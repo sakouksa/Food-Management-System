@@ -59,21 +59,21 @@
 
 
 
- <script>
-     $("#checkall").change(function() {
-         var checked = $(this).is(":checked");
-         if (checked) {
-             $(".custom-checkbox").each(function() {
-                 $(this).prop("checked", true);
-             });
+<script>
+    $("#checkall").change(function() {
+        var checked = $(this).is(":checked");
+        if (checked) {
+            $(".custom-checkbox").each(function() {
+                $(this).prop("checked", true);
+            });
 
-         } else {
-             $(".custom-checkbox").each(function() {
-                 $(this).prop("checked", false);
-             });
-         }
-     });
- </script>
+        } else {
+            $(".custom-checkbox").each(function() {
+                $(this).prop("checked", false);
+            });
+        }
+    });
+</script>
 
 
 <!----Sweet Alert---->
@@ -106,7 +106,7 @@
         Swal.fire({
             title: 'Error!',
             toast: true,
-             position: 'top-end',
+            position: 'top-end',
             text: '{{ session('error') }}',
             icon: 'error',
             background: '#282828',

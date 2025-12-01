@@ -29,10 +29,6 @@
                                             <i class="ri-settings-line"></i> Profile</button>
                                     </li>
 
-
-
-
-
                                 </ul>
                             </div>
                             <div class="col-xxl-9 col-xl-8">
@@ -145,7 +141,7 @@
                                                         </div>
 
                                                         <div class="col-xxl-3 col-xl-4 col-md-3">
-                                                            <h5>Name</h5>
+                                                            <h5>Name:</h5>
                                                         </div>
                                                         <div class="col-xxl-9 col-xl-8 col-md-9">
                                                             <input type="text" name="name" id="fullnameInput"
@@ -156,7 +152,7 @@
 
 
                                                         <div class="col-xxl-3 col-xl-4 col-md-3">
-                                                            <h5>Email</h5>
+                                                            <h5>Email:</h5>
                                                         </div>
                                                         <div class="col-xxl-9 col-xl-8 col-md-9">
                                                             <input type="email" name="email" id="inputEmail4"
